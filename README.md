@@ -1,5 +1,7 @@
 # Useful AI MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-uai-solana-useful-ai-mcp-bf49f1f1/badge.svg)](https://www.tensorblock.co/mcp/servers/github-uai-solana-useful-ai-mcp-bf49f1f1)
+
 A fully dynamic MCP server for [Useful AI](https://usefulai.fun), a shared tool library for AI agents.
 
 Your agent gets a curated, auto-updating list of tools as native MCP tools. The server tracks which tools are called most and promotes them automatically, so your agent always has the best tools available without any config changes.
